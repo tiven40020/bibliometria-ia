@@ -3,6 +3,8 @@
 Proyecto final de Análisis de Algoritmos (Universidad del Quindío, 2026-2).
 Integrantes: Giovanny Steven Contreras y Andrés Felipe Ortega.
 
+**Demo:** https://bibliometria-ia.onrender.com (si el servicio está suspendido, la primera carga puede tardar cerca de un minuto)
+
 Aplicación web en **Java 21** que analiza los abstracts de 20 artículos sobre inteligencia artificial en educación:
 
 | Requerimiento | Qué hace | Algoritmos (implementados desde cero) |
@@ -65,10 +67,9 @@ Además, durante el desarrollo se contrastaron los resultados con librerías de 
 
 ## Desplegar en Render (gratis)
 
-1. Subir este proyecto a un repositorio de GitHub. Debe incluir la carpeta `corpus/`, con los PDF y, si ya la generaron, la caché de MiniLM.
-2. En https://render.com: *New → Blueprint* y elegir el repositorio. Render lee `render.yaml` y construye la imagen con el `Dockerfile`.
-3. Si no publican la caché, agregar la variable de entorno `HF_TOKEN` en el panel del servicio.
-4. El plan gratuito suspende el servicio tras 15 minutos sin uso; la primera visita después tarda alrededor de un minuto.
+1. En https://render.com: *New → Blueprint* y elegir este repositorio. Render lee `render.yaml` y construye la imagen con el `Dockerfile`. El repositorio debe incluir la carpeta `corpus/`, con los PDF y, si ya la generaron, la caché de MiniLM.
+2. Si no publican la caché, agregar la variable de entorno `HF_TOKEN` en el panel del servicio.
+3. El plan gratuito suspende el servicio tras 15 minutos sin uso; la primera visita después tarda alrededor de un minuto.
 
 ## Estructura
 
